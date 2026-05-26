@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<OutputType>Exe</OutputType>
+		<TargetFramework>net10.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+	</PropertyGroup>
+	<PropertyGroup>
+		<ikvmVer>8.15.0</ikvmVer>
+		<ikvmMavenSdkVer>1.11.0</ikvmMavenSdkVer>
+		<IntermediateOutputPath>obj/$(ikvmVer)/$(ikvmMavenSdkVer)/</IntermediateOutputPath>
+		<OutputPath>bin/$(ikvmVer)/$(ikvmMavenSdkVer)/</OutputPath>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="IKVM" Version="$(ikvmVer)" />
+		<PackageReference Include="IKVM.Maven.Sdk" Version="$(ikvmMavenSdkVer)">
+			<PrivateAssets>all</PrivateAssets>
+			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+		</PackageReference>
+	</ItemGroup>
+	<ItemGroup>
+		<MavenReference Include="org.apache.tika:tika-core" Version="2.9.2" />
+		<MavenReference Include="org.apache.tika:tika-parsers-standard-package" Version="2.9.2" />
+	</ItemGroup>
+	<ItemGroup>
+	  <None Update="Resources\sample.rtf">
+	    <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+	  </None>
+	</ItemGroup>
+</Project>
