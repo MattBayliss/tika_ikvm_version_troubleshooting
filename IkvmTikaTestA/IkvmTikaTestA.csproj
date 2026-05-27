@@ -15,10 +15,7 @@
 
 	<ItemGroup>
 		<PackageReference Include="IKVM" Version="$(ikvmVer)" />
-		<PackageReference Include="IKVM.Maven.Sdk" Version="$(ikvmMavenSdkVer)">
-			<PrivateAssets>all</PrivateAssets>
-			<IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
-		</PackageReference>
+		<PackageReference Include="IKVM.Maven.Sdk" Version="$(ikvmMavenSdkVer)" />
 	</ItemGroup>
 	<ItemGroup>
 		<MavenReference Include="org.apache.tika:tika-core" Version="2.9.2" />

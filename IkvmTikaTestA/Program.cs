@@ -3,7 +3,6 @@ using org.apache.tika.metadata;
 using org.apache.tika.parser;
 using org.apache.tika.sax;
 using System.Text.RegularExpressions;
-using System.Reflection;
 using org.apache.tika.parser.microsoft.rtf;
 
 var sampleFile = new FileInfo(@"Resources\sample.rtf");
