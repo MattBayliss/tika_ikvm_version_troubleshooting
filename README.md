@@ -3,7 +3,7 @@
 A .net10 console app to demonstrate a bug(?) with IKVM 8.14.0+ and org.apache.tika
 
 In short, I have another application that extracts the text content from various file formats using [Apache Tika](https://tika.apache.org/).
-It on relies `org.apache.tika.parser.AutoDetectParser()` to determine which parser to use for the supplied file.
+It relies on `org.apache.tika.parser.AutoDetectParser()` to determine which parser to use for the supplied file.
 
 Upgrading from IKVM **8.13.0** to **8.14.0** appears to stop the AutoDetectParser() from loading or assigning the correct parser.
 
